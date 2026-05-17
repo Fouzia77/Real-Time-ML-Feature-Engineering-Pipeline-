@@ -298,8 +298,4 @@ Containing:
 
 ---
 
-# Author
 
-Farha Mohammad
-
-Real-Time ML Feature Engineering Pipeline using Apache Kafka and Apache Flink.
