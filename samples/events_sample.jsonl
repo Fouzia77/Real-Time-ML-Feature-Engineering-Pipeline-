@@ -1,0 +1,4 @@
+{"user_id": "user_binge_watcher_01", "content_id": "cnt_sci_fi_alpha_001", "event_type": "view", "dwell_time_ms": 8200, "timestamp": "2024-01-01T10:00:00Z"}
+{"user_id": "user_binge_watcher_01", "content_id": "cnt_sci_fi_alpha_001", "event_type": "click", "dwell_time_ms": 1100, "timestamp": "2024-01-01T10:02:00Z"}
+{"user_id": "user_binge_watcher_01", "content_id": "cnt_news_daily_002", "event_type": "like", "dwell_time_ms": 400, "timestamp": "2024-01-01T10:03:00Z"}
+{"user_id": "user_news_scanner_02", "content_id": "cnt_news_daily_002", "event_type": "view", "dwell_time_ms": 9000, "timestamp": "2024-01-01T10:04:00Z"}
